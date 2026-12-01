@@ -1,0 +1,1354 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+img {
+    width: 100%;
+}
+
+main {
+    background-color: #fdeac4;
+}
+
+body {
+    background-image:url(assets/graphics/portfolioBackground.webp) ;
+    background-size: cover;
+}
+
+
+/* fonts */
+
+.ubuntu-sans {
+    font-family: "Ubuntu Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+.arima {
+    font-family: "Arima", system-ui;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+/* color reference 
+
+darkRed = #210907
+darkWineRed = #701619
+wineRed = #A12B3A
+Strawberry = #DA3847
+cream = #FFCA9C
+paleYellow = #FFF1D6
+darkMudGreen = #626c1b
+
+*/
+
+/* general */
+
+
+h1 {
+    font-family: "Arima", system-ui;
+    color: #DA3847;
+    font-size: 4em;  
+    text-shadow: 0px 2px #A12B3A;
+    line-height: 1.5em;
+}
+
+h2 {
+    font-family: "Ubuntu Sans", sans-serif;
+    font-size: 1.8em;
+    line-height: 1em;
+}
+
+
+h3 {
+    font-family: "Ubuntu Sans", sans-serif;
+    font-weight: 700;
+    font-size: 1.2em;
+    line-height: 1em;
+}
+
+h4 {
+    font-family: "Ubuntu Sans", sans-serif;
+    font-weight: 600;
+    font-size: 0.9em;
+    line-height: 1em;
+}
+
+a {
+    text-decoration: none;
+}
+
+p {
+    font-family: "Ubuntu Sans", sans-serif;
+    line-height: normal;
+    font-weight: 500;
+    font-size: 0.9em;
+    line-height: 1.5em;
+}
+
+ul {
+    font-family: "Ubuntu Sans", sans-serif;
+    list-style: none;
+}
+
+/* header */
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #DA3847;
+}
+
+.logo a {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.logo a img {
+    width: 100%;
+    padding: 1em;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    border-top: 0.5em solid #FFCA9C;
+    border-bottom: 0.5em solid #FFCA9C;
+    background-color: #ea4a4a;
+}
+
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+}
+
+
+nav ul li {
+    width: 33.3%;
+    text-align: center;
+}
+
+
+nav ul li a {
+    color: #FFCA9C;
+    font-family: "Ubuntu Sans", sans-serif;
+    text-decoration: none;
+    font-weight: 600;
+    display: block;
+    padding: 1em;
+}
+
+nav ul li a:hover {
+    font-weight: 800;
+    transition: 0.2s;
+    background-color: #A12B3A;
+    color:#FFF1D6;
+}
+
+/* lower nav */
+
+
+.lowerNav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    border-top: 0.5em solid #FFCA9C;
+    background-color: #ea4a4a;
+}
+
+
+.lowerNav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+}
+
+
+.lowerNav ul li {
+    width: 50%;
+    text-align: center;
+}
+
+
+.lowerNav ul li a {
+    color: #FFCA9C;
+    font-family: "Ubuntu Sans", sans-serif;
+    text-decoration: none;
+    font-weight: 600;
+    display: block;
+    padding: 1em;
+    background-color: #A12B3A;
+}
+
+.lowerNav ul li a:hover {
+    font-weight: 800;
+    transition: 0.2s;
+    background-color: #DA3847;
+    color:#FFF1D6;
+}
+
+
+/* footer */
+
+footer {
+    width: 100%;
+    background-color: #A12B3A;
+}
+
+.footerBox {
+    background-color: #701619;
+    padding: 1em;
+    height: 100%;
+}
+
+.footerBox ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    list-style: none;
+}
+
+.footerBox ul li a {
+    color: #FFCA9C;
+    font-family: "Ubuntu Sans", sans-serif;
+    text-decoration: none;
+    font-weight: 300;
+    font-size: 0.8em;
+    display: block;
+    text-align: center;
+    padding: 0.5em;
+}
+
+.footerBox ul li a:hover {
+    letter-spacing: 1px;
+    color:#FFF1D6;
+    transition: 0.2s;
+}
+
+/* hero */
+
+.hero {
+    background-image: url(images/web_art/hero/splash_hero3.JPG);
+    background-position: left;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 0.5em solid #FFCA9C;
+    text-align: center;
+    background-repeat: no-repeat;
+}
+
+.heroText {
+    width: 100%;
+    padding: 3em;
+}
+
+.heroText h1 {
+    color: #DA3847;
+    line-height: 1em;
+}
+
+.heroText h2 {
+    padding-top: 1em;
+    line-height: 1.5em;
+    font-size: 1em;
+    color: #DA3847;
+    font-weight: 500;
+}
+
+/* feature */
+
+
+.feature {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 1em;
+    padding: 1em;
+}
+
+.feature h2 {
+    font-size: 2em;
+}
+
+.feature h3 {
+    font-size: 1em;
+}
+
+.featureTemplate2 {
+      width: 100%;
+}
+
+.featureBox1 {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.featureBox2 {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 1em;
+}
+
+.featureImage1 {
+    background-image:url(images/portolio_works/firewood/webFile/firewoodFeature_1.jpg);
+    background-position: right;
+    background-size: cover;
+    height: 100%;
+}
+
+.featureImage2 {
+    background-image:url(images/portolio_works/kentBasketballPoster/basketballFINAL.jpg);
+    background-position: center;
+    background-size:contain;
+    background-repeat: no-repeat;
+    background-color: white;
+    height: 100%;
+}
+
+.featureImage3 {
+    background-image:url(images/portolio_works/akronZooPoster/Allred_Final.JPG);
+    background-position: center;
+    background-size:contain;
+    background-repeat: no-repeat;
+    background-color: white;
+    height: 100%;
+}
+
+.featureText {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    color:#FFF1D6;
+    gap: 0.5em;
+    width: 100%;
+    padding: 1em;
+    text-align: center;
+    height: 20em;
+}
+
+.featureText2 {
+    padding: 2.5em;
+    height: 25em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    color:#FFF1D6;
+    gap: 0.5em;
+}
+
+
+.featureImgText1 a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    font-weight: 900;
+    font-size: 1.2em;
+    padding: 5%;
+    line-height: 1em;
+    text-align: center;
+}
+
+
+.featureImgText1 a p {
+    font-size: 90%;
+    font-weight: 400;
+}
+
+.featureImgText1 a:hover {
+    font-weight: 900;
+    transition: 0.2s;
+    background-color:#7d1e27f3 ;
+    text-shadow: none;
+    opacity: 100%;
+}
+
+
+/* gallery */
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 100%;
+
+}
+
+.galleryTitles {
+    width: 100%;
+    display: block;
+      text-align: center;
+}
+
+.galleryTitles h1 {
+    line-height: 1.2em;
+    width: 100%;
+    padding: 5%;
+    font-size: 2.3em;
+    text-shadow: 0px 1.5px 0px #701619;
+}
+
+.galleryTemplate1 {
+    height: 100%;
+    width: 100%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1em;
+}
+
+.galleryTemplate2 {
+    height: 100%;
+    width: 100%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    padding-bottom: 1em;
+    gap: 1em;
+}
+
+.galleryTemplate3 {
+    height: 100%;
+    width: 100%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+     padding-bottom: 1em;
+       gap: 1em;
+}
+
+.galleryFeature1 {
+    background-image: url(images/portolio_works/kentBasketballPoster/compressed/basketball_compressed.jpg);
+    background-color: #701619;
+    background-position: center;
+    background-size: cover;
+    height: 100%;
+}
+
+.galleryFeature2 {
+    background-image: url(images/portolio_works/kentBasketballPoster/compressed/basketball_compressed.jpg);
+    background-position: center;
+    background-size: cover;
+     background-color: #701619;
+}
+
+.galleryFeature3 {
+    background-image: url(images/portolio_works/kentBasketballPoster/compressed/basketball_compressed.jpg);
+    background-position: center;
+    background-size: cover;
+     background-color: #701619;
+}
+
+.galleryText {
+    display: block;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.00);
+}
+
+.galleryText a {
+    color:#FFCA9C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    font-weight: 900;
+    font-size: 1em;
+    line-height: 1em;
+    padding-top: 50%;
+    padding-bottom: 50%;
+}
+
+#horizontal a {
+    padding-top: 35%;
+    padding-bottom: 35%;
+}
+
+.galleryText a:hover {
+    color:#FFF1D6;
+    font-weight: 900;
+    transition: 0.2s;
+    background-color: rgba(0, 0, 0, 0.60);
+    text-shadow: none;
+    opacity: 100%;
+}
+
+#firewood {
+    background-image: url(images/portolio_works/firewood/webFile/spread1_noText.webp);
+    background-size: contain;
+    background-color: black;
+    background-repeat: no-repeat;
+}
+
+#DWP {
+     background-image:url(images/portolio_works/DWP/Coryposter1.jpg);
+    background-size: contain;
+    background-color: black;
+    background-repeat: no-repeat;
+    background-position: top;
+}
+
+
+#christmas {
+     background-image:url(images/portolio_works/christmasConvention/webFile/SantaPoster1.webp);
+    background-size: contain;
+    background-color: black;
+    background-repeat: no-repeat;
+    background-position: top;
+}
+
+
+#biography {
+     background-image:url(images/portolio_works/maryShelly/maryShelly1.jpg);
+    background-size: contain;
+    background-color: black;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#acres {
+     background-image: url(images/portolio_works/aThousandAcres/Book1_aThousandAcres_cover.jpg);
+    background-size: contain;
+    background-color: black;
+    background-repeat: no-repeat;
+    background-position: top;
+}
+
+#basketball {
+     background-image: url(images/portolio_works/kentBasketballPoster/basketballFINAL.jpg);
+    background-size: contain;
+    background-color: black;
+    background-repeat: no-repeat;
+    background-position: top;
+}
+
+#creatures {
+     background-image: url(images/portolio_works/akronZooPoster/Allred_Final.JPG);
+    background-size: contain;
+    background-color: black;
+    background-repeat: no-repeat;
+    background-position: top;
+}
+
+#archeology {
+     background-image:url(images/portolio_works/archeologyPoster/final_fixed.JPG) ;
+    background-size: contain;
+    background-color: black;
+    background-repeat: no-repeat;
+    background-position: top;
+}
+
+#dorothy {
+     background-image: url(images/portolio_works/dorothy/DI2_MP1.jpg);
+    background-size: contain;
+    background-color: black;
+    background-repeat: no-repeat;
+    background-position: top;
+}
+
+
+/* about */
+
+.aboutTemplate h2 {
+    text-align: center;
+    background-color: #FFCA9C;
+    color:#ea4a4a;
+    padding: 0.5em;
+}
+
+.aboutCol1 {
+    display: flex;
+    flex-direction: column;
+}
+
+.aboutRow1 {
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.aboutPic {
+    height: 25em;
+}
+
+.profilePic {
+    background-image:url(assets/pictures/proPic.png) ;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+}
+
+.aboutText {
+    color:#DA3847;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+}
+
+.aboutText h3 {
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding-bottom: 0.2em;
+}
+
+.aboutSkills {
+    color:#FFCA9C;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.aboutSkills h3 {
+    display: block;
+    font-size: 1.5em;
+    background-color: #A12B3A;
+    padding: 0.5em;
+}
+
+.aboutSkills ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+}
+
+.aboutSkills ul li {
+    padding: 1em;
+    background-color: #FFCA9C;
+    border: 0.2em solid #A12B3A;
+    border-radius: 20px;
+    color:#ea4a4a;
+    font-weight: 500;
+}
+
+.aboutAwards {
+    line-height: 2em;
+}
+
+.aboutAwards ul {
+    list-style:circle;
+    padding-left: 0.5em;
+}
+
+/* contact */
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1em;
+    width: 100%;
+}
+
+.contactHero {
+    background-image:url(images/web_art/hero/hero6.JPG) ;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    width: 100%;
+}
+
+.contactHero h1 {
+    background-color:#fffc9c77;
+    padding: 0.9em;
+    line-height: 1.3em;
+}
+
+.contactIntro {
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    color:#A12B3A;
+}
+
+.contactText {
+    background-color: #DA3847;
+    padding: 1em;
+    width: 100%;
+    color:#FFCA9C;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.contactText h3 {
+    font-size: 1.5em;
+    letter-spacing: 1px;
+    font-weight: 600;
+    padding-bottom: 0.2em;
+    border-bottom: 0.2em solid #FFCA9C;
+    width: 50%;
+}
+
+.contactText a {
+    color:#FFCA9C;
+}
+
+.contactText a:hover {
+    color:#fdeac4;
+    letter-spacing: 1px;
+    transition: 0.2s;
+}
+
+/* works */
+
+.projectTemplate0 {
+    display: flex;
+    flex-direction: column;
+    background-color: #DA3847;
+    gap: 1em;
+    border: 1em solid #DA3847;
+}
+
+.projectTemplate0 video {
+    padding: 0em 0.5em 0em 0.5em;
+}
+
+.projectTemplate1 {
+    display: flex;
+    flex-direction: column;
+    background-color: #DA3847;
+    gap: 1em;
+    border: 1em solid #DA3847;
+}
+
+.projectTemplate1 img {
+    padding: 0em 0.5em 0em 0.5em;
+}
+
+.projectPic video {
+    width: 100%;
+}
+
+.projectTemplate2 {
+    display: flex;
+    flex-direction: column;
+    background-color: #DA3847;
+    border-left: 1em solid #DA3847;
+    border-right: 1em solid #DA3847;
+    gap: 1em;
+}
+
+.projectTemplate2 img {
+    padding: 0em 0.5em 0em 0.5em;
+}
+
+
+.projectTemplate2-1 {
+    display: flex;
+    flex-direction: column;
+    background-color: #DA3847;
+    border-left: 1em solid #DA3847;
+    border-right: 1em solid #DA3847;
+    gap: 1em;
+}
+
+.projectTemplate2-1 img {
+    padding: 0em 0.5em 0em 0.5em;
+}
+
+.projectTemplate3 {
+    display: flex;
+    flex-direction: column;
+    background-color: #DA3847;
+    gap: 1em;
+    border: 1em solid #DA3847;
+}
+
+.projectTemplate3 img {
+    padding: 0em 0.5em 0em 0.5em;
+}
+
+
+.projectTemplate4 {
+    display: flex;
+    flex-direction: column;
+    background-color: #DA3847;
+    gap: 1em;
+    border: 1em solid #DA3847;
+}
+
+.projectTemplate4 img {
+    padding: 0em 0.5em 0em 0.5em;
+}
+
+.projectTemplate5 {
+    display: flex;
+    flex-direction: column;
+    background-color: #DA3847;
+    gap: 1em;
+    border: 1em solid #DA3847;
+}
+
+.projectTemplate5 img {
+    padding: 0em 0.5em 0em 0.5em;
+}
+
+.projectTemplate6 {
+    display: flex;
+    flex-direction: column;
+    background-color: #DA3847;
+    gap: 1em;
+    border: 1em solid #DA3847;
+}
+
+.projectTemplate6 img {
+    padding: 0em 0.5em 0em 0.5em;
+}
+
+.textBody {
+    padding: 1.5em;
+    color:#A12B3A;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    padding-top: 0em;
+}
+
+.workHeads h1 {
+    border-bottom: 0.1em solid #ea4a4a;
+    line-height: 1em;
+    color:#ea4a4a;
+    font-size: 3.5em;
+}
+
+.workHeads {
+    padding:1em;
+    border-radius: 20px;
+    margin: 1em;
+}
+
+.workHeads h2 {
+    color:#ea4a4a;
+    padding-top: 0.5em;
+}
+
+.worksTexts {
+    display: flex;
+    flex-direction: column;
+}
+
+.worksTexts h3 {
+    text-decoration: underline;
+    font-size: 1.4em;
+}
+
+@media screen and (min-width:500px) {
+
+    /* header */
+
+.logo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.logo a {
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #DA3847;
+}
+
+.logo a {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.logo a img {
+    width: 80%;
+    padding: 1em;
+}
+
+nav {
+    border: none;
+    background-color: transparent;
+}
+
+
+nav ul {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    width: 100%;
+    gap: 1em;
+}
+
+
+nav ul li {
+    width: 20%;
+    text-align: center;
+}
+
+
+nav ul li a {
+    font-weight: 600;
+    padding: 1em;
+    border: 0.3em solid #DA3847;
+    border-radius: 20px;
+}
+
+nav ul li a:hover {
+    background-color: #ea4a4a;
+    color:#FFF1D6;
+    border-color: #FFCA9C;
+}
+
+
+/* lower nav */
+
+
+.lowerNav ul li {
+    width: 25%;
+}
+
+/* footer */
+
+.footerBox ul {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: flex-start;
+    width: 100%;
+    height: 100%;
+    list-style: none;
+}
+
+.footerBox ul li {
+    width: 50%;
+    text-align: left;
+}
+
+/* hero */
+
+.hero {
+    text-align: left;
+    display: flex;
+    align-items: flex-start;
+    background-position: right;
+}
+
+.heroText {
+    width: 60%;
+}
+
+/* feature */
+
+.featureTemplate2 {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 1em;
+}
+
+.featureBox2 {
+    width: 50%;
+}
+
+
+.featureImgText1 a {
+    padding: 1%;
+}
+
+/* works */
+
+
+.galleryText a {
+    font-size: 1.5em;
+    padding-top: 40%;
+    padding-bottom: 40%;
+}
+
+.galleryTemplate3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1em;
+        padding: 0em;
+    padding-top: 1em;
+    padding-bottom: 0.5em;
+}
+
+.galleryTemplate2 {
+     display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1em;
+    padding: 0em;
+    padding-top: 1em;
+}
+
+/* about */
+
+.aboutCol1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #A12B3A;
+    height: 100%;
+    width: 100%;
+}
+
+.aboutCol2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 2em;
+    gap: 2em;
+}
+
+.aboutTemplate2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.aboutCol3 {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 2em;
+}
+
+.aboutRow1 {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.aboutPic {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profilePic {
+    width: 80%;
+    height: 80%;
+    padding: 2em;
+    border-radius: 100%;
+
+}
+
+.aboutBio {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 1em;
+}   
+
+.aboutText {
+    color:#FFCA9C;
+}
+
+.aboutExp {
+    background-color: #ea4a4a;
+    border-radius: 20px;
+}
+
+.aboutAwards {
+    background-color: #ea4a4a;
+    border-radius: 20px;
+}
+
+.aboutSkills {
+    background-color: #ea4a4a;
+     border-radius: 20px;
+}
+
+.aboutTemplate .aboutBio h2 {
+    border-radius: 0px 0px 0 0;
+}
+
+.aboutTemplate h2 {
+    border-radius: 20px 20px 0 0;
+}
+
+
+/* contact */
+
+.contact {
+    gap: 0;
+}
+
+.contactHero h1{
+    padding: 1.5em;
+}
+
+.contactIntro {
+  padding: 3em;
+}
+
+.contactTemplate {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 3em;
+    gap: 3em;
+    padding-bottom: 5em;
+}
+
+.contactText {
+    padding: 3em;
+}
+
+/* project pages */
+
+.worksTexts {
+    width: 80%;
+    margin: auto;
+}
+
+.textBody {
+    display: flex;
+}
+
+.projectPic {
+    width: 100%;
+}
+
+.projectTemplate0 {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+}
+
+.projectTemplate1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+.projectTemplate1 img{
+    width: 100%;
+}
+
+.projectTemplate2 {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 1em;
+}
+
+.projectTemplate2-1 {
+      display: grid;
+    grid-template-columns: 1fr 2.12fr;
+    gap: 1em;
+}
+
+.projectTemplate3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.projectTemplate4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    align-items: center;
+}
+
+.projectTemplate5 {
+    display: grid;
+    grid-template-columns: 1fr 0.78fr;
+    align-items: center;
+}
+
+
+.projectTemplate6 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    align-items: center;
+}
+
+}
+
+
+@media screen and (min-width:1000px) {
+
+main {
+    width: 90%;
+    margin: auto;
+}  
+
+header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #DA3847;
+}
+
+.logo a {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.logo a img {
+    width: 60%;
+    padding: 1em;
+}
+
+
+/* footer */
+
+
+footer {
+    width: 100%;
+    background-color: #A12B3A;
+}
+
+#lowerNav ul {
+    display: flex;
+    justify-content: flex-end;
+}
+
+#lowerNav ul li {
+    width: 33.3%;
+}
+
+#lowerNav ul li a{
+    border-color: #A12B3A;
+    border: none;
+    padding: 1.5em;
+    border-radius: 0;
+}
+
+#lowerNav ul li a:hover {
+    background-color: #DA3847;
+}
+
+.footerBox ul li {
+    width: 25%;
+}
+
+/* hero */
+
+
+.hero {
+    text-align: left;
+    display: flex;
+    align-items: flex-start;
+    background-position: 0px 0px;
+}
+
+.heroText {
+    width: 50%;
+    padding: 5em;
+}
+
+.heroText h1 {
+    font-size: 5em;
+}
+
+
+/* featured */
+
+.feature {
+    width: 95%;
+    margin: auto;
+}
+
+
+.featureText {
+    width: 60%;
+}
+
+/* works */
+
+.gallery {
+    width: 90%;
+    margin: auto;
+}
+
+
+.galleryText a {
+    color:#FFCA9C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    font-weight: 900;
+    font-size: 1em;
+    line-height: 1em;
+    padding-top: 50%;
+    padding-bottom: 50%;
+}
+
+#horizontal a {
+    padding-top: 25%;
+    padding-bottom: 25%;
+}
+
+/* about */
+
+
+.aboutTemplate2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 95%;
+    margin: auto;
+}
+
+.aboutPic {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2em;
+}
+
+.profilePic {
+    width: 60%;
+    height: 100%;
+}
+
+.aboutBio {
+    padding: 1em;
+    padding-left: 3em;
+}   
+
+.aboutBio .aboutText {
+    padding-left:0;
+}
+
+.aboutText {
+    padding: 2em;
+}
+
+}
